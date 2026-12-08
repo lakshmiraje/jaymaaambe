@@ -340,7 +340,7 @@ main iframe {
 }
 
 .site-footer {
-  background: var(--charcoal);
+  background: var(--black);
   color: var(--white);
   padding: 40px 20px 24px;
   border-top: 4px solid var(--gold);

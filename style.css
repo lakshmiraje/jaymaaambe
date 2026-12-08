@@ -401,11 +401,6 @@ main {
 }
 
 .site-footer {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  z-index: 10;
   padding: 10px 20px;
   font-size: 0.85rem;
 }
@@ -420,7 +415,7 @@ main {
   margin-bottom: 2px;
 }
 body {
-  padding-bottom: 140px;
+  padding-bottom: 0;
 }
 
 @media (max-width: 700px) {
